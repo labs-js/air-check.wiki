@@ -2,12 +2,13 @@
 
 ## Links of our interest:
 
-- this page have a lot of dessies data arround of the map:
+- this page have a lot of dessies data arround the world:
+***
 http://www.healthmap.org/en/
+***
 
 
-
-- FTP by NASA with climatic data in hdf format:
-
+- FTP by NASA with climatic data in hdf format: 
+***
 ftp://ladsweb.nascom.nasa.gov/allData/6/MOD04_L2/
- 
+*** 
