@@ -13,3 +13,7 @@
 * Open API with climatic data on real time: 
 
 >http://openweathermap.org/api
+
+*IA Resources
+
+>https://github.com/junku901/machine_learning
